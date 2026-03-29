@@ -36,6 +36,11 @@ Feature: QA Security Assessment — Login, XSS, and Session Tests
     And the system should detect MFA challenge if it is triggered
     And no automated bypass should be applied to CAPTCHA or MFA
 
+#  @Task1 @Login @BotDetection
+#  Scenario: Rapid automated requests should trigger bot detection responses
+#    When the user sends rapid repeated login requests with invalid credentials
+#    Then the application should trigger a bot detection or rate-limit response
+#    And the response should indicate temporary access denial
 
   # ============================================================
   # TASK 2 — XSS & Input Validation Testing
