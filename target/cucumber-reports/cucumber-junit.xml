@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="92.19" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-03-29T17:01:05.084944200Z">
+<testcase classname="QA Security Assessment — Login, XSS, and Session Tests" name="Valid credentials should authenticate the user successfully" time="5.611">
+<system-out><![CDATA[
+Given the user is on the login page.........................................passed
+When the user enters valid username and valid password......................passed
+And the user clicks the login button........................................passed
+Then the user should be redirected to the dashboard.........................passed
+And the dashboard heading should confirm successful login...................passed
+]]></system-out>
+</testcase>
+<testcase classname="QA Security Assessment — Login, XSS, and Session Tests" name="Invalid credentials should display an error message and capture a screenshot" time="3.915">
+<system-out><![CDATA[
+Given the user is on the login page.........................................passed
+When the user enters invalid username and invalid password..................passed
+And the user clicks the login button........................................passed
+Then an error message should be displayed on the login page.................passed
+And a screenshot should be captured on authentication failure...............passed
+]]></system-out>
+</testcase>
+<testcase classname="QA Security Assessment — Login, XSS, and Session Tests" name="CAPTCHA and MFA challenges should be detected but not bypassed" time="24.537">
+<system-out><![CDATA[
+Given the user is on the login page.........................................passed
+When the user enters valid username and valid password......................passed
+And the user clicks the login button........................................passed
+Then the system should detect CAPTCHA presence if it exists.................passed
+And the system should detect MFA challenge if it is triggered...............passed
+And no automated bypass should be applied to CAPTCHA or MFA.................passed
+]]></system-out>
+</testcase>
+<testcase classname="QA Security Assessment — Login, XSS, and Session Tests" name="Basic XSS script injection in username field should be blocked" time="3.52">
+<system-out><![CDATA[
+Given the user is on the login page.........................................passed
+When the user injects XSS payload type "basic-script" into the username field.passed
+And the user enters any password and submits the form.......................passed
+Then no JavaScript alert should be triggered on the page....................passed
+And the page source should not contain unescaped script tags................passed
+]]></system-out>
+</testcase>
+<testcase classname="QA Security Assessment — Login, XSS, and Session Tests" name="Image-based XSS payload in password field should be sanitized" time="3.43">
+<system-out><![CDATA[
+Given the user is on the login page.........................................passed
+When the user injects XSS payload type "basic-script" into the password field.passed
+And the user submits the form...............................................passed
+Then no JavaScript alert should be triggered on the page....................passed
+And the input should be sanitized in the DOM................................passed
+]]></system-out>
+</testcase>
+<testcase classname="QA Security Assessment — Login, XSS, and Session Tests" name="Special characters in login fields should be handled safely" time="3.65">
+<system-out><![CDATA[
+Given the user is on the login page.........................................passed
+When the user enters special characters into the username field.............passed
+And the user enters special characters into the password field..............passed
+And the user submits the form...............................................passed
+Then no system error or stack trace should be exposed in the response.......passed
+And the error message should be consistent and non-revealing................passed
+]]></system-out>
+</testcase>
+<testcase classname="QA Security Assessment — Login, XSS, and Session Tests" name="Error messages should not reveal sensitive security details" time="3.523">
+<system-out><![CDATA[
+Given the user is on the login page.........................................passed
+When the user enters an invalid username with value "admin".................passed
+And the user enters an invalid password with value "wrong"..................passed
+And the user clicks the login button........................................passed
+Then the error message should not reveal whether the username or password is incorrect.passed
+]]></system-out>
+</testcase>
+<testcase classname="QA Security Assessment — Login, XSS, and Session Tests" name="Old session token should be rejected after logout" time="29.824">
+<system-out><![CDATA[
+Given the user is on the login page.........................................passed
+When the user logs in with valid credentials................................passed
+And the session cookies are captured before logout..........................passed
+And the user logs out of the application....................................passed
+And the user attempts to reuse the old session token by re-injecting cookies.passed
+Then the application should reject the old session token....................passed
+]]></system-out>
+</testcase>
+<testcase classname="QA Security Assessment — Login, XSS, and Session Tests" name="Multiple active sessions should invalidate redundant session tokens" time="9.783">
+<system-out><![CDATA[
+Given the user is on the login page.........................................passed
+When the user logs in from the first browser session........................passed
+And the user logs in from a second browser session with the same credentials.passed
+Then the first session token should be invalidated or flagged as redundant..passed
+And the second session should be the only active valid session..............passed
+]]></system-out>
+</testcase>
+<testcase classname="QA Security Assessment — Login, XSS, and Session Tests" name="Session cookies should have Secure and HttpOnly flags set" time="4.209">
+<system-out><![CDATA[
+Given the user is on the login page.........................................passed
+When the user logs in with valid credentials................................passed
+And the session cookies are retrieved from the browser......................passed
+Then the session cookie should have the HttpOnly flag enabled...............passed
+And the session cookie should have the Secure flag enabled..................passed
+And the cookie should not be accessible via JavaScript......................passed
+]]></system-out>
+</testcase>
+</testsuite>

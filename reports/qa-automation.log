@@ -1,0 +1,246 @@
+2026-03-29 22:31:05.650 [INFO ] [main] com.qa.utils.ConfigReader - Configuration loaded from config/config.properties
+2026-03-29 22:31:05.653 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:05.653 [INFO ] [main] com.qa.hooks.Hooks - ▶  SCENARIO: Valid credentials should authenticate the user successfully
+2026-03-29 22:31:05.654 [INFO ] [main] com.qa.hooks.Hooks -    Tags    : [@Security, @Task1, @Login, @ValidLogin]
+2026-03-29 22:31:05.654 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:05.964 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-03-29 22:31:05.981 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Sumith\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-03-29 22:31:06.958 [INFO ] [main] com.qa.utils.DriverManager - Chrome WebDriver initialised (headless=false)
+2026-03-29 22:31:07.038 [INFO ] [main] com.qa.pages.LoginPage - Navigating to: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:08.961 [INFO ] [main] com.qa.pages.LoginPage - Login page opened: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:08.962 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Login page loaded successfully.
+2026-03-29 22:31:09.102 [INFO ] [main] com.qa.pages.LoginPage - Username field populated.
+2026-03-29 22:31:09.198 [INFO ] [main] com.qa.pages.LoginPage - Password field populated.
+2026-03-29 22:31:09.198 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Valid credentials entered.
+2026-03-29 22:31:10.599 [INFO ] [main] com.qa.pages.LoginPage - Login button clicked.
+2026-03-29 22:31:10.599 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Login button clicked.
+2026-03-29 22:31:10.617 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - User redirected to dashboard — URL: https://practicetestautomation.com/logged-in-successfully/
+2026-03-29 22:31:10.661 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Dashboard heading verified: 'Logged In Successfully'
+2026-03-29 22:31:10.663 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:10.663 [INFO ] [main] com.qa.hooks.Hooks - ■  SCENARIO END: Valid credentials should authenticate the user successfully [✅ PASSED]
+2026-03-29 22:31:10.663 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:10.864 [INFO ] [main] com.qa.utils.DriverManager - WebDriver session terminated.
+2026-03-29 22:31:10.868 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:10.868 [INFO ] [main] com.qa.hooks.Hooks - ▶  SCENARIO: Invalid credentials should display an error message and capture a screenshot
+2026-03-29 22:31:10.868 [INFO ] [main] com.qa.hooks.Hooks -    Tags    : [@Security, @Task1, @Login, @InvalidLogin, @LogFail]
+2026-03-29 22:31:10.869 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:10.879 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-03-29 22:31:10.885 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Sumith\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-03-29 22:31:11.540 [INFO ] [main] com.qa.utils.DriverManager - Chrome WebDriver initialised (headless=false)
+2026-03-29 22:31:11.592 [INFO ] [main] com.qa.pages.LoginPage - Navigating to: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:13.585 [INFO ] [main] com.qa.pages.LoginPage - Login page opened: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:13.585 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Login page loaded successfully.
+2026-03-29 22:31:13.718 [INFO ] [main] com.qa.pages.LoginPage - Username field populated.
+2026-03-29 22:31:13.814 [INFO ] [main] com.qa.pages.LoginPage - Password field populated.
+2026-03-29 22:31:13.814 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Invalid credentials entered.
+2026-03-29 22:31:14.412 [INFO ] [main] com.qa.pages.LoginPage - Login button clicked.
+2026-03-29 22:31:14.412 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Login button clicked.
+2026-03-29 22:31:14.459 [INFO ] [main] com.qa.pages.LoginPage - Error message captured: Your username is invalid!
+2026-03-29 22:31:14.459 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Error message confirmed: 'Your username is invalid!'
+2026-03-29 22:31:14.549 [INFO ] [main] com.qa.utils.ScreenshotHelper - Screenshot saved: C:\Users\Sumith\Downloads\qa-security-framework\qa-security-framework\.\screenshots\20260329_223114_460.png
+2026-03-29 22:31:14.636 [INFO ] [main] com.qa.utils.ScreenshotHelper - Screenshot saved: C:\Users\Sumith\Downloads\qa-security-framework\qa-security-framework\.\screenshots\20260329_223114_549.png
+2026-03-29 22:31:14.644 [INFO ] [main] com.qa.utils.ScreenshotHelper - Screenshot attached to scenario 'Invalid credentials should display an error message and capture a screenshot' from path: C:\Users\Sumith\Downloads\qa-security-framework\qa-security-framework\.\screenshots\20260329_223114_549.png
+2026-03-29 22:31:14.644 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Failure screenshot captured at: C:\Users\Sumith\Downloads\qa-security-framework\qa-security-framework\.\screenshots\20260329_223114_460.png
+2026-03-29 22:31:14.645 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:14.645 [INFO ] [main] com.qa.hooks.Hooks - ■  SCENARIO END: Invalid credentials should display an error message and capture a screenshot [✅ PASSED]
+2026-03-29 22:31:14.645 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:14.782 [INFO ] [main] com.qa.utils.DriverManager - WebDriver session terminated.
+2026-03-29 22:31:14.785 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:14.785 [INFO ] [main] com.qa.hooks.Hooks - ▶  SCENARIO: CAPTCHA and MFA challenges should be detected but not bypassed
+2026-03-29 22:31:14.785 [INFO ] [main] com.qa.hooks.Hooks -    Tags    : [@Security, @Task1, @Login, @CaptchaMFA]
+2026-03-29 22:31:14.785 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:14.794 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-03-29 22:31:14.799 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Sumith\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-03-29 22:31:15.402 [INFO ] [main] com.qa.utils.DriverManager - Chrome WebDriver initialised (headless=false)
+2026-03-29 22:31:15.450 [INFO ] [main] com.qa.pages.LoginPage - Navigating to: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:17.279 [INFO ] [main] com.qa.pages.LoginPage - Login page opened: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:17.279 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Login page loaded successfully.
+2026-03-29 22:31:17.402 [INFO ] [main] com.qa.pages.LoginPage - Username field populated.
+2026-03-29 22:31:17.495 [INFO ] [main] com.qa.pages.LoginPage - Password field populated.
+2026-03-29 22:31:17.495 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Valid credentials entered.
+2026-03-29 22:31:18.894 [INFO ] [main] com.qa.pages.LoginPage - Login button clicked.
+2026-03-29 22:31:18.894 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Login button clicked.
+2026-03-29 22:31:28.921 [INFO ] [main] com.qa.pages.LoginPage - CAPTCHA present: false
+2026-03-29 22:31:29.020 [INFO ] [main] com.qa.utils.ScreenshotHelper - Screenshot saved: C:\Users\Sumith\Downloads\qa-security-framework\qa-security-framework\.\screenshots\20260329_223128_921.png
+2026-03-29 22:31:29.024 [INFO ] [main] com.qa.utils.ScreenshotHelper - Screenshot attached to scenario 'CAPTCHA and MFA challenges should be detected but not bypassed' from path: C:\Users\Sumith\Downloads\qa-security-framework\qa-security-framework\.\screenshots\20260329_223128_921.png
+2026-03-29 22:31:29.024 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - CAPTCHA detection result: false (detection only)
+2026-03-29 22:31:39.076 [INFO ] [main] com.qa.pages.LoginPage - MFA challenge present: false
+2026-03-29 22:31:39.175 [INFO ] [main] com.qa.utils.ScreenshotHelper - Screenshot saved: C:\Users\Sumith\Downloads\qa-security-framework\qa-security-framework\.\screenshots\20260329_223139_077.png
+2026-03-29 22:31:39.177 [INFO ] [main] com.qa.utils.ScreenshotHelper - Screenshot attached to scenario 'CAPTCHA and MFA challenges should be detected but not bypassed' from path: C:\Users\Sumith\Downloads\qa-security-framework\qa-security-framework\.\screenshots\20260329_223139_077.png
+2026-03-29 22:31:39.177 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - MFA challenge detection result: false (detection only)
+2026-03-29 22:31:39.178 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Confirmed: No CAPTCHA/MFA bypass attempted.
+2026-03-29 22:31:39.178 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:39.178 [INFO ] [main] com.qa.hooks.Hooks - ■  SCENARIO END: CAPTCHA and MFA challenges should be detected but not bypassed [✅ PASSED]
+2026-03-29 22:31:39.178 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:39.320 [INFO ] [main] com.qa.utils.DriverManager - WebDriver session terminated.
+2026-03-29 22:31:39.326 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:39.326 [INFO ] [main] com.qa.hooks.Hooks - ▶  SCENARIO: Basic XSS script injection in username field should be blocked
+2026-03-29 22:31:39.326 [INFO ] [main] com.qa.hooks.Hooks -    Tags    : [@Security, @Task2, @XSS, @InputValidation]
+2026-03-29 22:31:39.326 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:39.334 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-03-29 22:31:39.339 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Sumith\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-03-29 22:31:39.939 [INFO ] [main] com.qa.utils.DriverManager - Chrome WebDriver initialised (headless=false)
+2026-03-29 22:31:39.988 [INFO ] [main] com.qa.pages.LoginPage - Navigating to: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:41.843 [INFO ] [main] com.qa.pages.LoginPage - Login page opened: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:41.843 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Login page loaded successfully.
+2026-03-29 22:31:41.844 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - XSS payload resolved for key 'basic-script' [value masked]
+2026-03-29 22:31:41.985 [INFO ] [main] com.qa.pages.LoginPage - Username field populated.
+2026-03-29 22:31:41.985 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - XSS injection [key=basic-script] into username field complete.
+2026-03-29 22:31:42.078 [INFO ] [main] com.qa.pages.LoginPage - Password field populated.
+2026-03-29 22:31:42.663 [INFO ] [main] com.qa.pages.LoginPage - Login button clicked.
+2026-03-29 22:31:42.663 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Form submitted with XSS payload.
+2026-03-29 22:31:42.664 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - XSS alert check passed — no JS alert triggered.
+2026-03-29 22:31:42.684 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Page source XSS reflection check passed.
+2026-03-29 22:31:42.685 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:42.685 [INFO ] [main] com.qa.hooks.Hooks - ■  SCENARIO END: Basic XSS script injection in username field should be blocked [✅ PASSED]
+2026-03-29 22:31:42.685 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:42.844 [INFO ] [main] com.qa.utils.DriverManager - WebDriver session terminated.
+2026-03-29 22:31:42.846 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:42.846 [INFO ] [main] com.qa.hooks.Hooks - ▶  SCENARIO: Image-based XSS payload in password field should be sanitized
+2026-03-29 22:31:42.847 [INFO ] [main] com.qa.hooks.Hooks -    Tags    : [@Security, @Task2, @XSS, @InputValidation]
+2026-03-29 22:31:42.847 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:42.855 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-03-29 22:31:42.860 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Sumith\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-03-29 22:31:43.445 [INFO ] [main] com.qa.utils.DriverManager - Chrome WebDriver initialised (headless=false)
+2026-03-29 22:31:43.494 [INFO ] [main] com.qa.pages.LoginPage - Navigating to: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:45.349 [INFO ] [main] com.qa.pages.LoginPage - Login page opened: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:45.349 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Login page loaded successfully.
+2026-03-29 22:31:45.351 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - XSS payload resolved for key 'basic-script' [value masked]
+2026-03-29 22:31:45.505 [INFO ] [main] com.qa.pages.LoginPage - Password field populated.
+2026-03-29 22:31:45.505 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - XSS injection [key=basic-script] into password field complete.
+2026-03-29 22:31:46.107 [INFO ] [main] com.qa.pages.LoginPage - Login button clicked.
+2026-03-29 22:31:46.108 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Form submitted.
+2026-03-29 22:31:46.109 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - XSS alert check passed — no JS alert triggered.
+2026-03-29 22:31:46.138 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - DOM sanitization check passed.
+2026-03-29 22:31:46.139 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:46.139 [INFO ] [main] com.qa.hooks.Hooks - ■  SCENARIO END: Image-based XSS payload in password field should be sanitized [✅ PASSED]
+2026-03-29 22:31:46.140 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:46.276 [INFO ] [main] com.qa.utils.DriverManager - WebDriver session terminated.
+2026-03-29 22:31:46.278 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:46.278 [INFO ] [main] com.qa.hooks.Hooks - ▶  SCENARIO: Special characters in login fields should be handled safely
+2026-03-29 22:31:46.278 [INFO ] [main] com.qa.hooks.Hooks -    Tags    : [@Security, @Task2, @XSS, @InputValidation]
+2026-03-29 22:31:46.278 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:46.285 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-03-29 22:31:46.289 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Sumith\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-03-29 22:31:46.888 [INFO ] [main] com.qa.utils.DriverManager - Chrome WebDriver initialised (headless=false)
+2026-03-29 22:31:46.937 [INFO ] [main] com.qa.pages.LoginPage - Navigating to: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:48.859 [INFO ] [main] com.qa.pages.LoginPage - Login page opened: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:48.859 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Login page loaded successfully.
+2026-03-29 22:31:49.012 [INFO ] [main] com.qa.pages.LoginPage - Username field populated.
+2026-03-29 22:31:49.012 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Special characters entered in username field.
+2026-03-29 22:31:49.122 [INFO ] [main] com.qa.pages.LoginPage - Password field populated.
+2026-03-29 22:31:49.123 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Special characters entered in password field.
+2026-03-29 22:31:49.712 [INFO ] [main] com.qa.pages.LoginPage - Login button clicked.
+2026-03-29 22:31:49.713 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Form submitted.
+2026-03-29 22:31:49.728 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Stack trace exposure check passed.
+2026-03-29 22:31:49.759 [INFO ] [main] com.qa.pages.LoginPage - Error message captured: Your username is invalid!
+2026-03-29 22:31:49.759 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Error message non-revealing check passed.
+2026-03-29 22:31:49.760 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:49.760 [INFO ] [main] com.qa.hooks.Hooks - ■  SCENARIO END: Special characters in login fields should be handled safely [✅ PASSED]
+2026-03-29 22:31:49.760 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:49.926 [INFO ] [main] com.qa.utils.DriverManager - WebDriver session terminated.
+2026-03-29 22:31:49.928 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:49.928 [INFO ] [main] com.qa.hooks.Hooks - ▶  SCENARIO: Error messages should not reveal sensitive security details
+2026-03-29 22:31:49.928 [INFO ] [main] com.qa.hooks.Hooks -    Tags    : [@Security, @Task2, @XSS, @InputValidation]
+2026-03-29 22:31:49.928 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:49.936 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-03-29 22:31:49.941 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Sumith\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-03-29 22:31:50.519 [INFO ] [main] com.qa.utils.DriverManager - Chrome WebDriver initialised (headless=false)
+2026-03-29 22:31:50.571 [INFO ] [main] com.qa.pages.LoginPage - Navigating to: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:52.384 [INFO ] [main] com.qa.pages.LoginPage - Login page opened: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:52.384 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Login page loaded successfully.
+2026-03-29 22:31:52.498 [INFO ] [main] com.qa.pages.LoginPage - Username field populated.
+2026-03-29 22:31:52.498 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Username entered: admin
+2026-03-29 22:31:52.581 [INFO ] [main] com.qa.pages.LoginPage - Password field populated.
+2026-03-29 22:31:52.581 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Password entered.
+2026-03-29 22:31:53.176 [INFO ] [main] com.qa.pages.LoginPage - Login button clicked.
+2026-03-29 22:31:53.176 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Login button clicked.
+2026-03-29 22:31:53.207 [INFO ] [main] com.qa.pages.LoginPage - Error message captured: Your username is invalid!
+2026-03-29 22:31:53.207 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Error message is generic — passed.
+2026-03-29 22:31:53.285 [INFO ] [main] com.qa.utils.ScreenshotHelper - Screenshot saved: C:\Users\Sumith\Downloads\qa-security-framework\qa-security-framework\.\screenshots\20260329_223153_207.png
+2026-03-29 22:31:53.288 [INFO ] [main] com.qa.utils.ScreenshotHelper - Screenshot attached to scenario 'Error messages should not reveal sensitive security details' from path: C:\Users\Sumith\Downloads\qa-security-framework\qa-security-framework\.\screenshots\20260329_223153_207.png
+2026-03-29 22:31:53.288 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:53.288 [INFO ] [main] com.qa.hooks.Hooks - ■  SCENARIO END: Error messages should not reveal sensitive security details [✅ PASSED]
+2026-03-29 22:31:53.288 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:53.451 [INFO ] [main] com.qa.utils.DriverManager - WebDriver session terminated.
+2026-03-29 22:31:53.454 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:53.454 [INFO ] [main] com.qa.hooks.Hooks - ▶  SCENARIO: Old session token should be rejected after logout
+2026-03-29 22:31:53.454 [INFO ] [main] com.qa.hooks.Hooks -    Tags    : [@Security, @Task3, @Session, @TokenReuse]
+2026-03-29 22:31:53.454 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:31:53.462 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-03-29 22:31:53.466 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Sumith\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-03-29 22:31:54.068 [INFO ] [main] com.qa.utils.DriverManager - Chrome WebDriver initialised (headless=false)
+2026-03-29 22:31:54.115 [INFO ] [main] com.qa.pages.LoginPage - Navigating to: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:55.882 [INFO ] [main] com.qa.pages.LoginPage - Login page opened: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:31:55.883 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Login page loaded successfully.
+2026-03-29 22:31:55.989 [INFO ] [main] com.qa.pages.LoginPage - Username field populated.
+2026-03-29 22:31:56.079 [INFO ] [main] com.qa.pages.LoginPage - Password field populated.
+2026-03-29 22:31:57.403 [INFO ] [main] com.qa.pages.LoginPage - Login button clicked.
+2026-03-29 22:31:57.411 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - User logged in — URL: https://practicetestautomation.com/logged-in-successfully/
+2026-03-29 22:31:57.418 [INFO ] [main] com.qa.utils.CookieHelper - Session snapshot captured — 1 cookies stored.
+2026-03-29 22:31:57.419 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Session snapshot captured — 1 cookies.
+2026-03-29 22:32:18.032 [WARN ] [main] com.qa.pages.DashboardPage - Logout button not found, attempting URL-based logout.
+2026-03-29 22:32:20.256 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - User logged out — URL: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:32:20.311 [INFO ] [main] com.qa.utils.CookieHelper - All cookies deleted from current browser session.
+2026-03-29 22:32:20.316 [INFO ] [main] com.qa.utils.CookieHelper - Re-injected cookie: nfd-enable-cf-opt
+2026-03-29 22:32:23.112 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Session replay attempted — URL: https://practicetestautomation.com/logged-in-successfully/
+2026-03-29 22:32:23.116 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:32:23.117 [INFO ] [main] com.qa.hooks.Hooks - ■  SCENARIO END: Old session token should be rejected after logout [✅ PASSED]
+2026-03-29 22:32:23.117 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:32:23.277 [INFO ] [main] com.qa.utils.DriverManager - WebDriver session terminated.
+2026-03-29 22:32:23.279 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:32:23.279 [INFO ] [main] com.qa.hooks.Hooks - ▶  SCENARIO: Multiple active sessions should invalidate redundant session tokens
+2026-03-29 22:32:23.279 [INFO ] [main] com.qa.hooks.Hooks -    Tags    : [@Security, @Task3, @Session, @ConcurrentSessions]
+2026-03-29 22:32:23.279 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:32:23.286 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-03-29 22:32:23.290 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Sumith\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-03-29 22:32:23.877 [INFO ] [main] com.qa.utils.DriverManager - Chrome WebDriver initialised (headless=false)
+2026-03-29 22:32:23.925 [INFO ] [main] com.qa.pages.LoginPage - Navigating to: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:32:26.780 [INFO ] [main] com.qa.pages.LoginPage - Login page opened: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:32:26.780 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Login page loaded successfully.
+2026-03-29 22:32:26.889 [INFO ] [main] com.qa.pages.LoginPage - Username field populated.
+2026-03-29 22:32:26.993 [INFO ] [main] com.qa.pages.LoginPage - Password field populated.
+2026-03-29 22:32:28.401 [INFO ] [main] com.qa.pages.LoginPage - Login button clicked.
+2026-03-29 22:32:28.408 [INFO ] [main] com.qa.utils.CookieHelper - Session snapshot captured — 1 cookies stored.
+2026-03-29 22:32:28.408 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - First session logged in — cookies captured.
+2026-03-29 22:32:28.415 [INFO ] [main] com.qa.utils.CookieHelper - All cookies deleted from current browser session.
+2026-03-29 22:32:28.416 [INFO ] [main] com.qa.pages.LoginPage - Navigating to: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:32:28.778 [INFO ] [main] com.qa.pages.LoginPage - Login page opened: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:32:28.906 [INFO ] [main] com.qa.pages.LoginPage - Username field populated.
+2026-03-29 22:32:29.008 [INFO ] [main] com.qa.pages.LoginPage - Password field populated.
+2026-03-29 22:32:30.461 [INFO ] [main] com.qa.pages.LoginPage - Login button clicked.
+2026-03-29 22:32:30.465 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Second session logged in.
+2026-03-29 22:32:30.469 [INFO ] [main] com.qa.utils.CookieHelper - All cookies deleted from current browser session.
+2026-03-29 22:32:30.473 [INFO ] [main] com.qa.utils.CookieHelper - Re-injected cookie: nfd-enable-cf-opt
+2026-03-29 22:32:32.893 [INFO ] [main] com.qa.utils.CookieHelper - Total cookies found: 1
+2026-03-29 22:32:32.894 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Second session validated — 1 active cookies.
+2026-03-29 22:32:32.895 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:32:32.895 [INFO ] [main] com.qa.hooks.Hooks - ■  SCENARIO END: Multiple active sessions should invalidate redundant session tokens [✅ PASSED]
+2026-03-29 22:32:32.895 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:32:33.062 [INFO ] [main] com.qa.utils.DriverManager - WebDriver session terminated.
+2026-03-29 22:32:33.064 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:32:33.064 [INFO ] [main] com.qa.hooks.Hooks - ▶  SCENARIO: Session cookies should have Secure and HttpOnly flags set
+2026-03-29 22:32:33.064 [INFO ] [main] com.qa.hooks.Hooks -    Tags    : [@Security, @Task3, @Session, @CookieFlags]
+2026-03-29 22:32:33.064 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:32:33.072 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-03-29 22:32:33.075 [INFO ] [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Sumith\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-03-29 22:32:33.673 [INFO ] [main] com.qa.utils.DriverManager - Chrome WebDriver initialised (headless=false)
+2026-03-29 22:32:33.705 [INFO ] [main] com.qa.pages.LoginPage - Navigating to: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:32:35.548 [INFO ] [main] com.qa.pages.LoginPage - Login page opened: https://practicetestautomation.com/practice-test-login/
+2026-03-29 22:32:35.549 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Login page loaded successfully.
+2026-03-29 22:32:35.667 [INFO ] [main] com.qa.pages.LoginPage - Username field populated.
+2026-03-29 22:32:35.751 [INFO ] [main] com.qa.pages.LoginPage - Password field populated.
+2026-03-29 22:32:37.088 [INFO ] [main] com.qa.pages.LoginPage - Login button clicked.
+2026-03-29 22:32:37.095 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - User logged in — URL: https://practicetestautomation.com/logged-in-successfully/
+2026-03-29 22:32:37.100 [INFO ] [main] com.qa.utils.CookieHelper - Total cookies found: 1
+2026-03-29 22:32:37.100 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - Session cookies retrieved — count: 1
+2026-03-29 22:32:37.105 [WARN ] [main] com.qa.utils.CookieHelper - Cookie 'PHPSESSID' not found in current session.
+2026-03-29 22:32:37.105 [INFO ] [main] com.qa.utils.CookieHelper - Cookie 'nfd-enable-cf-opt' HttpOnly flag: true
+2026-03-29 22:32:37.110 [WARN ] [main] com.qa.utils.CookieHelper - Cookie 'PHPSESSID' not found in current session.
+2026-03-29 22:32:37.110 [INFO ] [main] com.qa.utils.CookieHelper - Cookie 'nfd-enable-cf-opt' Secure flag: false
+2026-03-29 22:32:37.110 [WARN ] [main] com.qa.stepdefs.SecurityStepDefinitions - SECURITY FINDING: Cookie 'nfd-enable-cf-opt' missing Secure flag.
+2026-03-29 22:32:37.114 [INFO ] [main] com.qa.stepdefs.SecurityStepDefinitions - JavaScript cookie accessibility check passed.
+2026-03-29 22:32:37.116 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:32:37.116 [INFO ] [main] com.qa.hooks.Hooks - ■  SCENARIO END: Session cookies should have Secure and HttpOnly flags set [✅ PASSED]
+2026-03-29 22:32:37.116 [INFO ] [main] com.qa.hooks.Hooks - ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-29 22:32:37.272 [INFO ] [main] com.qa.utils.DriverManager - WebDriver session terminated.

@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.qa</groupId>
+    <artifactId>qa-security-framework</artifactId>
+    <version>1.0.0</version>
+    <packaging>jar</packaging>
+
+    <name>QA Security Automation Framework</name>
+    <description>Selenium + Cucumber + JUnit BDD Framework for Security Testing</description>
+
+    <properties>
+        <!-- ── Java ── -->
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+        <!-- ── Dependency versions (all latest stable as of March 2026) ── -->
+        <!-- Selenium -->
+        <selenium.version>4.41.0</selenium.version>
+
+        <!-- Cucumber 7.34.0 — released Mar 4 2026 -->
+        <cucumber.version>7.34.0</cucumber.version>
+
+        <!-- JUnit 4 — kept at 4.13.2 (latest in 4.x line, stable) -->
+        <junit.version>4.13.2</junit.version>
+
+        <!-- WebDriverManager 6.3.3 — released Nov 8 2025 -->
+        <webdrivermanager.version>6.3.3</webdrivermanager.version>
+
+        <!-- Log4j2 2.25.3 — released Dec 16 2025 (latest stable 2.x) -->
+        <log4j.version>2.25.3</log4j.version>
+
+        <!-- Jackson 2.18.3 — latest stable -->
+        <jackson.version>2.18.3</jackson.version>
+
+        <!-- Commons IO 2.18.0 — latest stable -->
+        <commons.io.version>2.18.0</commons.io.version>
+
+        <!-- Masterthought Cucumber Reporting 5.8.5 — latest stable -->
+        <masterthought.version>5.10.2</masterthought.version>
+
+        <!-- Cucumber Messages version to resolve conflict -->
+        <cucumber.messages.version>30.1.0</cucumber.messages.version>
+    </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <!-- Force cucumber-messages to a specific version to resolve conflicts -->
+            <dependency>
+                <groupId>io.cucumber</groupId>
+                <artifactId>messages</artifactId>
+                <version>${cucumber.messages.version}</version>
+            </dependency>
+            <!-- Also force cucumber-query to avoid transitive conflicts -->
+            <dependency>
+                <groupId>io.cucumber</groupId>
+                <artifactId>query</artifactId>
+                <version>14.3.0</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+    <dependencies>
+
+        <!-- ══════════════════════════════════════════════════
+             SELENIUM 4.41.0
+             Latest release — Feb 20 2026
+             Full CDP support, W3C BiDi, virtual authenticator
+        ══════════════════════════════════════════════════ -->
+        <dependency>
+            <groupId>org.seleniumhq.selenium</groupId>
+            <artifactId>selenium-java</artifactId>
+            <version>${selenium.version}</version>
+        </dependency>
+
+        <!-- ══════════════════════════════════════════════════
+             WEBDRIVERMANAGER 6.3.3
+             Auto-manages chromedriver / geckodriver / edgedriver
+             Latest release — Nov 8 2025
+        ══════════════════════════════════════════════════ -->
+        <dependency>
+            <groupId>io.github.bonigarcia</groupId>
+            <artifactId>webdrivermanager</artifactId>
+            <version>${webdrivermanager.version}</version>
+        </dependency>
+
+        <!-- ══════════════════════════════════════════════════
+             CUCUMBER 7.34.0
+             Latest release — Mar 4 2026
+             All 3 artifacts must use the SAME version
+        ══════════════════════════════════════════════════ -->
+        <dependency>
+            <groupId>io.cucumber</groupId>
+            <artifactId>cucumber-java</artifactId>
+            <version>${cucumber.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>io.cucumber</groupId>
+            <artifactId>cucumber-junit</artifactId>
+            <version>${cucumber.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>io.cucumber</groupId>
+            <artifactId>cucumber-core</artifactId>
+            <version>${cucumber.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- ══════════════════════════════════════════════════
+             JUNIT 4.13.2
+             Latest stable in the JUnit 4 line
+             Required by cucumber-junit (JUnit 4 runner)
+        ══════════════════════════════════════════════════ -->
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>${junit.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- ══════════════════════════════════════════════════
+             MASTERTHOUGHT CUCUMBER REPORTING 5.10.2
+             Generates rich HTML reports from cucumber.json
+             Run: mvn verify → target/cucumber-html-reports/
+        ══════════════════════════════════════════════════ -->
+        <dependency>
+            <groupId>net.masterthought</groupId>
+            <artifactId>cucumber-reporting</artifactId>
+            <version>${masterthought.version}</version>
+            <scope>compile</scope>
+        </dependency>
+
+        <!-- ══════════════════════════════════════════════════
+             LOG4J2 2.25.3
+             Latest stable 2.x — Dec 16 2025
+             Fixes all known CVEs including Log4Shell
+        ══════════════════════════════════════════════════ -->
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-api</artifactId>
+            <version>${log4j.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-core</artifactId>
+            <version>${log4j.version}</version>
+        </dependency>
+        <!-- SLF4J → Log4j2 bridge (for Selenium/WDM internal logging) -->
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-slf4j2-impl</artifactId>
+            <version>${log4j.version}</version>
+        </dependency>
+
+        <!-- ══════════════════════════════════════════════════
+             UTILITIES
+        ══════════════════════════════════════════════════ -->
+        <!-- Commons IO 2.18.0 — file read/write, screenshot save -->
+        <dependency>
+            <groupId>commons-io</groupId>
+            <artifactId>commons-io</artifactId>
+            <version>${commons.io.version}</version>
+        </dependency>
+
+        <!-- Jackson 2.18.3 — JSON parsing for config/data -->
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-databind</artifactId>
+            <version>${jackson.version}</version>
+        </dependency>
+
+    </dependencies>
+
+    <build>
+        <plugins>
+
+            <!-- ── Compiler — Java 17 ── -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.13.0</version>
+                <configuration>
+                    <source>17</source>
+                    <target>17</target>
+                    <encoding>UTF-8</encoding>
+                </configuration>
+            </plugin>
+
+            <!-- ── Surefire 3.5.2 — runs Cucumber via JUnit runner ── -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.5.2</version>
+                <configuration>
+                    <includes>
+                        <include>**/CucumberRunner.java</include>
+                    </includes>
+                    <!-- Fail-safe: keep going even if tests fail so reports generate -->
+                    <testFailureIgnore>true</testFailureIgnore>
+                </configuration>
+            </plugin>
+
+            <!-- ── Masterthought Rich HTML Report ──
+                 Run: mvn verify
+                 Output: target/cucumber-html-reports/overview-features.html
+                 Reads the cucumber.json written by the html/json plugin in CucumberRunner
+            ── -->
+            <plugin>
+                <groupId>net.masterthought</groupId>
+                <artifactId>maven-cucumber-reporting</artifactId>
+                <version>${masterthought.version}</version>
+                <executions>
+                    <execution>
+                        <id>generate-cucumber-report</id>
+                        <phase>verify</phase>
+                        <goals>
+                            <goal>generate</goal>
+                        </goals>
+                        <configuration>
+                            <projectName>QA Security Automation Framework</projectName>
+                            <outputDirectory>${project.build.directory}/cucumber-html-reports</outputDirectory>
+                            <inputDirectory>${project.build.directory}/cucumber-reports</inputDirectory>
+                            <jsonFiles>
+                                <param>**/*.json</param>
+                            </jsonFiles>
+                            <!-- Do not fail the build on test failures — let the report generate -->
+                            <checkBuildResult>false</checkBuildResult>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+
+        </plugins>
+
+        <!-- Ensure config + feature files are on the test classpath -->
+        <testResources>
+            <testResource>
+                <directory>src/test/resources</directory>
+            </testResource>
+        </testResources>
+    </build>
+
+</project>
